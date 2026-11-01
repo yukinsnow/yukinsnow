@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Yukinsnow — 把好奇心，做成可以使用的东西。</title>
+<desc id="desc">米白色背景与森林绿色的开源创作手记横幅。</desc>
+<rect width="1200" height="390" rx="18" fill="#f8f9f5"/>
+<g font-family="'Noto Sans SC','Microsoft YaHei',sans-serif">
+<rect x="48" y="35" width="38" height="38" rx="10" fill="#386c4c"/>
+<text x="56" y="62" fill="#ffffff" font-size="29" font-weight="700">y.</text>
+<text x="100" y="60" fill="#26372c" font-size="20" font-weight="700">yukinsnow</text>
+<text x="252" y="59" fill="#788078" font-size="13">/ Open-source notebook</text>
+<path d="M48 94H1152" stroke="#dfe4db"/>
+<circle cx="53" cy="129" r="4" fill="#699368"/>
+<text x="68" y="133" fill="#788078" font-size="11" letter-spacing="2">IDEA → BUILD → REFINE</text>
+<text x="48" y="202" fill="#26372c" font-size="44" font-weight="700">把好奇心，</text>
+<text x="48" y="267" fill="#386c4c" font-size="44" font-weight="700">做成可以使用的东西。</text>
+<text x="50" y="318" fill="#788078" font-size="15">音乐创作 · 媒体工具 · 网络连接 · 硬件探索</text>
+<circle cx="966" cy="228" r="119" fill="#edf1e7"/>
+<circle cx="966" cy="228" r="144" fill="none" stroke="#dfe4db"/>
+<g transform="rotate(-6 955 220)">
+<rect x="824" y="147" width="277" height="171" rx="10" fill="#fffef8" stroke="#d8e0ce"/>
+<path d="M840 182H1085" stroke="#e5e9df"/>
+<g fill="#a4b594"><circle cx="844" cy="165" r="3"/><circle cx="856" cy="165" r="3"/><circle cx="868" cy="165" r="3"/></g>
+<text x="996" y="169" fill="#788078" font-size="11">notebook.md</text>
+<text x="846" y="229" fill="#386c4c" font-size="23" font-weight="600">灵感不设限。</text>
+<text x="846" y="265" fill="#788078" font-size="14">小工具，也值得认真打磨。</text>
+<text x="846" y="297" fill="#8d9783" font-size="9" letter-spacing="1">ALWAYS A WORK IN PROGRESS_</text>
+</g>
+<rect x="1012" y="110" width="128" height="33" rx="6" fill="#e1ead6"/>
+<text x="1028" y="132" fill="#577147" font-size="13">↗ 持续迭代中</text>
+</g></svg>
