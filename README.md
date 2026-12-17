@@ -12,7 +12,7 @@
   <a href="https://github.com/yukinsnow/Projects">作品集 ↗</a> ·
   <a href="https://lyrics.response.run/">体验词格酱 ↗</a> ·
   <a href="https://github.com/yukinsnow?tab=repositories">全部仓库 ↗</a> ·
-  <a href="https://buy.stripe.com/aFa9AV1vKfSDfTY88Tc3m00">支持我 ♥</a>
+  <a href="https://buy.stripe.com/aFa9AV1vKfSDfTY88Tc3m00">请我喝咖啡 · Buy me a coffee ☕</a>
 </p>
 
 ---
@@ -66,13 +66,14 @@
 
 ---
 
-### 支持我
+### ☕ 请我喝咖啡 · Buy Me a Coffee
 
-如果这些小工具帮到了你，欢迎请我喝杯咖啡，让它们继续被认真打磨。
+如果这些小工具帮到了你，欢迎请我喝杯咖啡，让它们继续被认真打磨。<br />
+If my tools helped you, a coffee keeps them getting polished. Thank you!
 
 <p>
   <a href="https://buy.stripe.com/aFa9AV1vKfSDfTY88Tc3m00">
-    <img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E6%88%91-Stripe-386c4c?style=for-the-badge&logo=stripe&logoColor=white" alt="通过 Stripe 支持我" />
+    <img src="https://img.shields.io/badge/%E8%AF%B7%E6%88%91%E5%96%9D%E5%92%96%E5%95%A1%20%C2%B7%20Buy%20me%20a%20coffee-Stripe-386c4c?style=for-the-badge&logo=stripe&logoColor=white" alt="请我喝咖啡 · Buy me a coffee" />
   </a>
 </p>
 
