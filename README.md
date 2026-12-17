@@ -77,6 +77,13 @@ If my tools helped you, a coffee keeps them getting polished. Thank you!
   </a>
 </p>
 
+<p>
+  <a href="https://buy.stripe.com/aFa9AV1vKfSDfTY88Tc3m00">
+    <img src="./assets/buy-me-a-coffee-qr.png" alt="扫码请我喝咖啡 · Scan to buy me a coffee" width="160" />
+  </a><br />
+  <sub>手机扫码 · Scan with your phone</sub>
+</p>
+
 ---
 
 <p align="center">
