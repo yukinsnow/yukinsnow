@@ -11,7 +11,8 @@
 <p align="center">
   <a href="https://github.com/yukinsnow/Projects">作品集 ↗</a> ·
   <a href="https://lyrics.response.run/">体验词格酱 ↗</a> ·
-  <a href="https://github.com/yukinsnow?tab=repositories">全部仓库 ↗</a>
+  <a href="https://github.com/yukinsnow?tab=repositories">全部仓库 ↗</a> ·
+  <a href="https://buy.stripe.com/aFa9AV1vKfSDfTY88Tc3m00">支持我 ♥</a>
 </p>
 
 ---
@@ -62,6 +63,18 @@
 - **[NetScope](https://github.com/yukinsnow/NetScope)** — Android 原生网络状态工具，让连接信息一眼清楚。
 - **[LuCI · DJI 4G](https://github.com/yukinsnow/luci-app-dji-4g)** — 为 GL-MG1300 与 DJI 一代 4G 模块打造的局域网短信管理工具。
 - **[Lite Link](https://github.com/yukinsnow/Lite-Link)** — 基于开源项目衍生，让 Switch Lite 通过局域网化身电脑手柄。
+
+---
+
+### 支持我
+
+如果这些小工具帮到了你，欢迎请我喝杯咖啡，让它们继续被认真打磨。
+
+<p>
+  <a href="https://buy.stripe.com/aFa9AV1vKfSDfTY88Tc3m00">
+    <img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E6%88%91-Stripe-386c4c?style=for-the-badge&logo=stripe&logoColor=white" alt="通过 Stripe 支持我" />
+  </a>
+</p>
 
 ---
 
