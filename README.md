@@ -1,83 +1,57 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Yukinsnow — 把好奇心，做成可以使用的东西。" width="100%" />
+  <img src="./assets/header.svg" width="100%" alt="Yukinsnow · Programmer × Producer｜海边录音室的日落，和一只戴耳机的猫" />
 </p>
 
 <p align="center">
-  <b>Programmer / Producer</b><br />
-  一些从零开始的想法，一些重新出发的老朋友。<br />
-  做音乐创作、媒体处理与设备连接的小工具，让灵感有一个轻巧的入口。
+  我是 <b>Yukinsnow</b>，写歌，也写代码。<br />
+  副歌多了一个字，手边少了一个手柄。<br />
+  我的小工具，常常就从这里开始。
 </p>
 
 <p align="center">
-  <a href="https://github.com/yukinsnow/Projects">作品集 ↗</a> ·
-  <a href="https://lyrics.response.run/">体验词格酱 ↗</a> ·
-  <a href="https://github.com/yukinsnow?tab=repositories">全部仓库 ↗</a> ·
-  <a href="https://buy.stripe.com/aFa9AV1vKfSDfTY88Tc3m00">请我喝咖啡 · Buy me a coffee ☕</a>
+  <a href="https://response.run/">听音乐</a>　·　<a href="https://github.com/yukinsnow/Projects">作品集</a>　·　<a href="https://github.com/yukinsnow?tab=repositories">全部仓库</a>
 </p>
 
----
+### 精选项目
 
-### 最近在做什么
+<p>
+  <a href="https://github.com/yukinsnow/cige-chan"><img align="left" src="./assets/cige-chan.png" width="42" alt="" /></a>
+  <b><a href="https://github.com/yukinsnow/cige-chan">词格酱</a></b>　<a href="https://lyrics.response.run/">在线写词 ↗</a><br />
+  按旋律逐格填词，逐句核对哪些字要唱多个音。
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p>
+  <a href="https://github.com/yukinsnow/SongScope"><img align="left" src="./assets/songscope.png" width="42" alt="" /></a>
+  <b><a href="https://github.com/yukinsnow/SongScope">SongScope</a></b>　<a href="https://songscope.response.run/">网页版 ↗</a><br />
+  不启动 Studio One，也能查看音轨、插件和 MIDI。
+</p>
 
-#### [词格酱 · CigeChan](https://github.com/yukinsnow/cige-chan)
-让灵感，刚好落在格子里。按词格逐字填词，把字数与停顿交给格子，把注意力留给表达。
+<p>
+  <a href="https://github.com/yukinsnow/ikaBeat"><img align="left" src="./assets/ikabeat.png" width="42" alt="" /></a>
+  <b><a href="https://github.com/yukinsnow/ikaBeat">ikaBeat</a></b>　<a href="https://github.com/yukinsnow/ikaBeat/releases/latest">下载 ↗</a><br />
+  离线批量测 BPM，把每首歌的节拍标在波形上。
+</p>
 
-`Tauri` `歌词创作` `跨平台`
+<p>
+  <a href="https://github.com/yukinsnow/elaina"><img align="left" src="./assets/elaina.png" width="42" alt="" /></a>
+  <b><a href="https://github.com/yukinsnow/elaina">elaina</a></b>　<a href="https://github.com/yukinsnow/elaina/releases/latest">下载 ↗</a><br />
+  给视频换音轨，不必重压画面。也能单独提取音频。
+</p>
 
-</td>
-<td width="50%" valign="top">
+<p>
+  <a href="https://github.com/yukinsnow/Lite-Link"><img align="left" src="./assets/lite-link.png" width="42" alt="" /></a>
+  <b><a href="https://github.com/yukinsnow/Lite-Link">Lite Link</a></b>　<a href="https://github.com/yukinsnow/Lite-Link/releases/latest">下载 ↗</a><br />
+  用 Switch Lite 当手柄，需自制环境。源自 NXInput 等。
+</p>
 
-#### [Vocal Grid](https://github.com/yukinsnow/vocal-grid)
-让 MIDI，走进人声创作。将 MIDI 转为可继续编辑的 Synthesizer V 工程。
-
-`C# / WinForms` `SwiftUI` `MIDI → SVP`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### [ikaBeat](https://github.com/yukinsnow/ikaBeat)
-听见音乐，也看见节拍。跨平台离线 BPM 分析，查看波形与节拍，并导出分析结果。
-
-`Tauri 2` `React` `Essentia WASM`
-
-</td>
-<td width="50%" valign="top">
-
-#### [elaina](https://github.com/yukinsnow/elaina)
-给繁琐的媒体处理，一个轻巧入口。视频压制、音轨替换与音频提取，由本机 FFmpeg 完成。
-
-`Tauri 2` `Rust` `FFmpeg`
-
-</td>
-</tr>
-</table>
-
-### 不止于创作工具
-
-- **[NetScope](https://github.com/yukinsnow/NetScope)** — Android 原生网络状态工具，让连接信息一眼清楚。
-- **[LuCI · DJI 4G](https://github.com/yukinsnow/luci-app-dji-4g)** — 为 GL-MG1300 与 DJI 一代 4G 模块打造的局域网短信管理工具。
-- **[Lite Link](https://github.com/yukinsnow/Lite-Link)** — 基于开源项目衍生，让 Switch Lite 通过局域网化身电脑手柄。
-
----
-
-### ☕ 请我喝咖啡 · Buy Me a Coffee
-
-<a href="https://buy.stripe.com/aFa9AV1vKfSDfTY88Tc3m00">
-  <img src="./assets/buy-me-a-coffee.svg" alt="请我喝杯咖啡 · Buy me a coffee — 扫码或点击通过 Stripe 支持 / Scan or click to support via Stripe" width="100%" />
-</a>
-
-<p align="center">
-  <sub>手机扫码，或<a href="https://buy.stripe.com/aFa9AV1vKfSDfTY88Tc3m00">点这里</a>打开 Stripe · Scan with your phone, or <a href="https://buy.stripe.com/aFa9AV1vKfSDfTY88Tc3m00">click here</a></sub>
+<p>
+  <a href="https://github.com/yukinsnow/ServiceDeck"><img align="left" src="./assets/servicedeck.png" width="42" alt="" /></a>
+  <b><a href="https://github.com/yukinsnow/ServiceDeck">ServiceDeck</a></b>　<a href="https://github.com/yukinsnow/ServiceDeck/releases/latest">下载 ↗</a><br />
+  在 Windows 上筛出自己装的服务，一键启停或重启。
 </p>
 
 ---
 
 <p align="center">
-  <sub>小工具，也值得认真打磨。<br />保持好奇，继续构建。</sub>
+  <a href="https://buy.stripe.com/aFa9AV1vKfSDfTY88Tc3m00"><img src="./assets/buy-me-a-coffee.svg" width="100%" alt="请我喝杯咖啡 · Buy me a coffee｜点击或扫码通过 Stripe 赞赏 Yukinsnow" /></a>
 </p>
