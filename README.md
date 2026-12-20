@@ -8,7 +8,7 @@
   <a href="https://response.run/"><img src="./assets/buttons/response.svg" width="170" alt="应答组 RE-SPONSE"></a>
 </p>
 
-### 精选项目 · Featured projects
+### 精选项目&nbsp;· Featured&nbsp;projects
 
 <p>
   <a href="https://github.com/yukinsnow/ServiceDeck"><picture><source media="(max-width: 600px)" srcset="./assets/cards/servicedeck-compact.svg"><img src="./assets/cards/servicedeck.svg" width="422" align="top" alt="ServiceDeck 服务管家：区分系统服务与自己安装的服务，一键启停或重启。Start, stop or restart the Windows services you installed."></picture></a><!--
@@ -19,8 +19,11 @@
   --><a href="https://github.com/yukinsnow/ikaBeat"><picture><source media="(max-width: 600px)" srcset="./assets/cards/ikabeat-compact.svg"><img src="./assets/cards/ikabeat.svg" width="422" align="top" alt="ikaBeat：离线批量分析歌曲 BPM，在波形上查看节拍。Offline batch BPM analysis, with beats on the waveform."></picture></a>
 </p>
 
+### 在浏览器中直接使用&nbsp;· Try&nbsp;in&nbsp;your&nbsp;browser
+
 <p>
-  <sub>在浏览器中直接使用 · Try in your browser<br><a href="https://lyrics.response.run/">词格酱&nbsp;CigeChan&nbsp;↗</a> &nbsp;·&nbsp; <a href="https://songscope.response.run/">SongScope&nbsp;↗</a></sub>
+  <a href="https://lyrics.response.run/"><img src="./assets/buttons/try-cigechan.svg" width="329" alt="在线使用词格酱 CigeChan：lyrics.response.run"></a>
+  <a href="https://songscope.response.run/"><img src="./assets/buttons/try-songscope.svg" width="329" alt="在线使用 SongScope：songscope.response.run"></a>
 </p>
 
 <br>
